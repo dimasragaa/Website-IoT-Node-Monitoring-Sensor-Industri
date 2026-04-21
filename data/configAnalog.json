@@ -1,0 +1,50 @@
+{
+  "AI1": {
+    "name": "HUMI",
+    "inputType": "4-20 mA",
+    "filter": 0,
+    "filterPeriod": 0.1,
+    "scaling": 1,
+    "lowLimit": 0,
+    "highLimit": 99.9,
+    "callibration": 0,
+    "mValue": 1,
+    "cValue": 0
+  },
+  "AI2": {
+    "name": "TEMP",
+    "inputType": "4-20 mA",
+    "filter": 0,
+    "filterPeriod": 0.1,
+    "scaling": 1,
+    "lowLimit": -19.9,
+    "highLimit": 60,
+    "callibration": 0,
+    "mValue": 1,
+    "cValue": 0
+  },
+  "AI3": {
+    "name": "TEST-BLOW-004_TEMP001",
+    "inputType": "4-20 mA",
+    "filter": 0,
+    "filterPeriod": 0.1,
+    "scaling": 1,
+    "lowLimit": 0,
+    "highLimit": 5,
+    "callibration": 0,
+    "mValue": 1,
+    "cValue": 0
+  },
+  "AI4": {
+    "name": "DUMMY",
+    "inputType": "4-20 mA",
+    "filter": 0,
+    "filterPeriod": 0.1,
+    "scaling": 1,
+    "lowLimit": 0,
+    "highLimit": 5,
+    "callibration": 0,
+    "mValue": 1,
+    "cValue": 0
+  }
+}
